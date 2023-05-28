@@ -41,3 +41,17 @@ Models
 
 
 ## Mobile Design
+
+```mermaid
+flowchart TD
+    Landing --> Login
+    Landing --> Register
+
+    UserPage --> UserProfile
+    UserPage --> AddPet --> AddPetPRofile
+    UserPage --> ManagePets
+
+    Matches 
+
+    MessageMatchesPage
+```
