@@ -3,7 +3,7 @@
 ```mermaid
 
 sequenceDiagram
-    Mobile ->> Backend: "Email and Pass to REgister"
+    Mobile ->> Backend: "Email and Pass to Register"
     Backend ->> Mobile: "Token to use for auth"
 
     Mobile ->> Backend: "Send profile data for the pet owner"
@@ -11,7 +11,7 @@ sequenceDiagram
 
     Mobile ->> Backend: "Request matches"
 
-    Backend ->> Mobile: "A list of matchwes"
+    Backend ->> Mobile: "A list of matches"
 
     Mobile ->> Backend: "Send a confirmation or rejection"
 
