@@ -1,3 +1,5 @@
+```mermaid
+
 sequenceDiagram
     Mobile ->> Backend: "Email and Pass to REgister"
     Backend ->> Mobile: "Token to use for auth"
@@ -12,3 +14,5 @@ sequenceDiagram
     Mobile ->> Backend: "Send a confirmation or rejection"
 
     Backend ->> Mobile: "Contact information email"
+
+```
