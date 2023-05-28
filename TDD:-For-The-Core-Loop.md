@@ -1,3 +1,5 @@
+## Communication Pattern
+
 ```mermaid
 
 sequenceDiagram
@@ -16,3 +18,26 @@ sequenceDiagram
     Backend ->> Mobile: "Contact information email"
 
 ```
+
+
+## BackEnd Design
+
+API Endpoints
+- POST: Login
+- POST: Regsiter
+- POST: UserPRofile
+- POST: PetPRofile
+- GET: List of MAtches
+- POST: MatchAcceptReject
+
+
+Models
+- Users
+- UserProfile
+- UserPets
+- UserPetProfile
+- Matches (does this need to be persistant?)
+- AcceptOrRejectMatch
+
+
+## Mobile Design
