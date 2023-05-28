@@ -1,0 +1,6 @@
+- sign up/login
+- create a profile for themselves
+- create a profile for pet
+- see matches based on their profiles and other users in the system
+- swipe left or right to agree to match
+- contact/chat with match if both agre
